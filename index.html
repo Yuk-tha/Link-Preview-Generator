@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Link Preview Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Link Preview Generator</h1>
+      <p>Turn any website URL into a beautiful preview card.</p>
+    </header>
+
+    <section class="generator-card">
+      <form id="previewForm">
+        <label for="urlInput">Website URL</label>
+
+        <div class="input-group">
+          <input
+            type="url"
+            id="urlInput"
+            placeholder="https://example.com"
+            required
+          >
+          <button type="submit">Generate Preview</button>
+        </div>
+      </form>
+
+      <p id="message"></p>
+
+      <div id="previewContainer" class="preview-container hidden">
+        <div class="preview-image">
+          <img id="previewImage" src="" alt="Website preview">
+        </div>
+
+        <div class="preview-content">
+          <span id="previewDomain"></span>
+          <h2 id="previewTitle"></h2>
+          <p id="previewDescription"></p>
+          <a id="previewLink" href="#" target="_blank" rel="noopener noreferrer">
+            Visit Website
+          </a>
+        </div>
+
+        <button type="button" id="copyButton">Copy Link</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Link Preview Generator · Built with HTML, CSS & JavaScript</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
